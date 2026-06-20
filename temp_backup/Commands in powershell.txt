@@ -1,0 +1,4 @@
+   cd "C:\Users\nemes\Desktop\Embeded systems\EmbededSystemP3\Personal_ProjectP3"
+   python listener.py
+
+python listener.py
