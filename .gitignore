@@ -1,0 +1,19 @@
+# IDE / editor
+.vscode/
+.idea/
+
+# MicroPico extension
+.micropico
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML training data (auto-generated, large)
+system_history.json
+
+# Other project folders not part of the controller
+blink/
+ds1302/
+pico_sdk_import/
+Commands in powershell/
